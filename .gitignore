@@ -1,12 +1,17 @@
-# 빌드 결과물
-bin/
-obj/
+# CMake build output
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
 
-# macOS
+# IDE files
+.vscode/
+.idea/
+
+# macOS and Windows files
 .DS_Store
-
-# Windows
 Thumbs.db
-
-# Claude Code
-.claude/
+Desktop.ini
