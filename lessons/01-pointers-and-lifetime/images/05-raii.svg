@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" viewBox="0 0 760 260" role="img" aria-labelledby="title desc">
+  <title id="title">값 보관과 단독 소유권을 넘기는 두 등록 방식</title>
+  <desc id="desc">값 보관 방식은 목록의 원소 수명에 정리를 맡긴다. unique_ptr 방식은 등록 성공 시 목록으로 소유권을 옮긴다. 실패하면 지역 소유자가 정리한다.</desc>
+  <defs><marker id="head" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="6" orient="auto"><path d="M0 0 L10 4 L0 8Z" fill="#516677"/></marker></defs>
+  <rect width="760" height="260" rx="14" fill="#fafbfd"/>
+  <g font-family="'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <text x="97" y="41" text-anchor="middle" font-size="16" font-weight="600" fill="#20354a">보관 방식</text>
+  <text x="350" y="41" text-anchor="middle" font-size="16" font-weight="600" fill="#20354a">신규 번호 · 등록 성공</text>
+  <text x="626" y="41" text-anchor="middle" font-size="16" font-weight="600" fill="#20354a">중복 번호 · 등록 거절</text>
+  <rect x="20" y="65" width="154" height="73" rx="10" fill="#eef2f7" stroke="#91a4b7"/>
+  <text x="97" y="107.5" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">값 보관</text>
+  <rect x="202" y="65" width="256" height="73" rx="10" fill="#e3f5ee" stroke="#59a48c"/>
+  <text x="330" y="98.5" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">목록에 회원을 보관</text>
+  <text x="330" y="121.5" text-anchor="middle" font-size="15" font-weight="450" fill="#20354a">목록 원소로 직접 보관</text>
+  <rect x="486" y="65" width="254" height="73" rx="10" fill="#fff3dd" stroke="#c69a45"/>
+  <text x="613" y="98.5" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">목록에 추가하지 않음</text>
+  <text x="613" y="121.5" text-anchor="middle" font-size="15" font-weight="450" fill="#20354a">지역 후보는 범위 끝에서 소멸</text>
+  <rect x="20" y="157" width="154" height="73" rx="10" fill="#eef2f7" stroke="#91a4b7"/>
+  <text x="97" y="199.5" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">unique_ptr</text>
+  <rect x="202" y="157" width="256" height="73" rx="10" fill="#e3f5ee" stroke="#59a48c"/>
+  <text x="330" y="190.5" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">목록에 소유권 이전</text>
+  <text x="330" y="213.5" text-anchor="middle" font-size="15" font-weight="450" fill="#20354a">목록이 회원을 소유</text>
+  <rect x="486" y="157" width="254" height="73" rx="10" fill="#fff3dd" stroke="#c69a45"/>
+  <text x="613" y="190.5" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">지역 소유자가 정리</text>
+  <text x="613" y="213.5" text-anchor="middle" font-size="15" font-weight="450" fill="#20354a">범위 끝에서 회원도 소멸</text>
+  </g>
+</svg>

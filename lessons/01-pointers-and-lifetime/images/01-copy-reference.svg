@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" role="img" aria-labelledby="title desc">
+  <title id="title">닉네임 변경 후 원본 목록 다시 조회</title>
+  <desc id="desc">처음에는 두 실험 모두 하늘이다. 복사본에 쓰면 재조회 시 하늘, 참조로 쓰면 재조회 시 바다가 나온다.</desc>
+  <defs><marker id="head" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="6" orient="auto"><path d="M0 0 L10 4 L0 8Z" fill="#516677"/></marker></defs>
+  <rect width="760" height="240" rx="14" fill="#fafbfd"/>
+  <g font-family="'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <text x="95" y="43" text-anchor="middle" font-size="16" font-weight="600" fill="#20354a">전달 방식</text>
+  <text x="356" y="43" text-anchor="middle" font-size="16" font-weight="600" fill="#20354a">함수 안에서 변경</text>
+  <text x="637" y="43" text-anchor="middle" font-size="16" font-weight="600" fill="#20354a">42번 다시 조회</text>
+  <rect x="20" y="67" width="150" height="62" rx="10" fill="#eef2f7" stroke="#91a4b7"/>
+  <text x="95" y="104" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">값으로 전달</text>
+  <rect x="215" y="67" width="282" height="62" rx="10" fill="#fff3dd" stroke="#c69a45"/>
+  <text x="356" y="95" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">복사본을 수정</text>
+  <text x="356" y="118" text-anchor="middle" font-size="15" font-weight="450" fill="#20354a">하늘 → 바다</text>
+  <rect x="544" y="67" width="186" height="62" rx="10" fill="#e5f0ff" stroke="#6496cc"/>
+  <text x="637" y="104" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">원본은 하늘</text>
+  <path d="M170 98 H209" fill="none" stroke="#516677" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+  <path d="M497 98 H538" fill="none" stroke="#516677" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+  <rect x="20" y="152" width="150" height="62" rx="10" fill="#eef2f7" stroke="#91a4b7"/>
+  <text x="95" y="189" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">참조로 전달</text>
+  <rect x="215" y="152" width="282" height="62" rx="10" fill="#e5f0ff" stroke="#6496cc"/>
+  <text x="356" y="180" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">목록 속 원본을 수정</text>
+  <text x="356" y="203" text-anchor="middle" font-size="15" font-weight="450" fill="#20354a">하늘 → 바다</text>
+  <rect x="544" y="152" width="186" height="62" rx="10" fill="#e3f5ee" stroke="#59a48c"/>
+  <text x="637" y="189" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">원본은 바다</text>
+  <path d="M170 183 H209" fill="none" stroke="#516677" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+  <path d="M497 183 H538" fill="none" stroke="#516677" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+  </g>
+</svg>

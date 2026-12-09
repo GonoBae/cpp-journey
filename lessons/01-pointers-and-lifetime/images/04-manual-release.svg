@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="294" viewBox="0 0 760 294" role="img" aria-labelledby="title desc">
+  <title id="title">중복 가입을 거절할 때의 수동 해제</title>
+  <desc id="desc">이미 등록된 42번으로 새 객체를 하나 할당한다. 중복 거절 전 새 객체를 해제하면 기존 회원만 남고, 해제를 빠뜨리고 마지막 주소를 잃으면 누수다.</desc>
+  <defs><marker id="head" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="7" markerHeight="6" orient="auto"><path d="M0 0 L10 4 L0 8Z" fill="#516677"/></marker></defs>
+  <rect width="760" height="294" rx="14" fill="#fafbfd"/>
+  <g font-family="'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+  <rect x="170" y="16" width="420" height="67" rx="10" fill="#e5f0ff" stroke="#6496cc"/>
+  <text x="380" y="46.5" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">42번 가입 요청용 객체 할당</text>
+  <text x="380" y="69.5" text-anchor="middle" font-size="15" font-weight="450" fill="#20354a">목록에는 기존 42번이 이미 있음</text>
+  <path d="M380 83 V108 H190 V125" fill="none" stroke="#516677" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+  <path d="M380 108 H570 V125" fill="none" stroke="#516677" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+  <rect x="35" y="132" width="310" height="59" rx="10" fill="#e3f5ee" stroke="#59a48c"/>
+  <text x="190" y="167.5" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">거절 전에 새 객체 해제</text>
+  <rect x="415" y="132" width="310" height="59" rx="10" fill="#fff3dd" stroke="#c69a45"/>
+  <text x="570" y="167.5" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">그대로 반환해 마지막 주소를 잃음</text>
+  <path d="M190 191 V213" fill="none" stroke="#516677" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+  <path d="M570 191 V213" fill="none" stroke="#516677" stroke-width="2" stroke-linejoin="round" marker-end="url(#head)"/>
+  <rect x="35" y="219" width="310" height="56" rx="10" fill="#e3f5ee" stroke="#59a48c"/>
+  <text x="190" y="253" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">기존 회원만 남음</text>
+  <rect x="415" y="219" width="310" height="56" rx="10" fill="#fceae7" stroke="#c77d72"/>
+  <text x="570" y="253" text-anchor="middle" font-size="19" font-weight="650" fill="#20354a">새 객체의 메모리 누수</text>
+  </g>
+</svg>
